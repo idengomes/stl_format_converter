@@ -14,9 +14,11 @@
 #define STL_ATTRIBUTE_SIZE ((size_t)2)
 #define STL_TRIANGLE_SIZE ((size_t)(STL_NORMAL_VECTOR_SIZE + STL_VERTEX_SIZE * 3 + STL_ATTRIBUTE_SIZE)) // = 50
 
-typedef float stl_num_t; static_assert(sizeof(stl_num_t) * CHAR_BIT == 32, "the `float` type is not 32 bits, continuing would likely result in an invalid STL");
+typedef float stl_num_t;
+static_assert(sizeof(stl_num_t) * CHAR_BIT == 32, "the `float` type is not 32 bits, continuing would likely result in an invalid STL");
 
 typedef uint8_t stl_header_t[STL_HEADER_SIZE];
 typedef uint32_t stl_triangle_count_t;
+typedef uint16_t stl_attribute_t;
 
 #endif
