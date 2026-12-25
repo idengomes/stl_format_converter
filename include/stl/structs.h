@@ -1,7 +1,9 @@
 #ifndef STL_STRUCTS_H
 #define STL_STRUCTS_H
 
-#include <stl_defs.h>
+#include <defs.h>
+
+// These are still for the BINARY format
 
 typedef struct {
 	stl_num_t x;
